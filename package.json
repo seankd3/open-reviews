@@ -1,0 +1,19 @@
+{
+  "name": "openreviews",
+  "version": "1.0.0",
+  "description": "Self-hosted review system. Own your reviews.",
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch src/server.js",
+    "start": "node src/server.js",
+    "build:widget": "node scripts/build-widget.js"
+  },
+  "dependencies": {
+    "@hono/node-server": "^1.19.9",
+    "better-sqlite3": "^11.0.0",
+    "hono": "^4.0.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.20.0"
+  }
+}
