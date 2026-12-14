@@ -2,13 +2,7 @@
 
 **Self-hosted review system. Own your reviews. Stop paying Trustpilot.**
 
-<p align="center">
-  <a href="https://github.com/sponsors/Sean-Kenneth-Doherty">💝 Sponsor</a> •
-  <a href="https://buy.stripe.com/test_xxx">💰 Pay What You Want</a>
-</p>
-
-> **Free & Open Source** - This project is MIT licensed and always will be.  
-> If it saves you money (Trustpilot charges $299/mo), consider paying what you think it's worth.
+> **Free & Open Source** - MIT licensed (see [LICENSE](LICENSE)).
 
 Trustpilot charges $299/mo to embed reviews YOUR customers wrote. That's insane.
 
@@ -19,8 +13,8 @@ OpenReviews is a free, self-hosted alternative you can deploy in one command.
 ### Option 1: Docker (Recommended)
 
 ```bash
-git clone https://github.com/yourname/openreviews
-cd openreviews
+git clone https://github.com/seankd3/open-reviews.git
+cd open-reviews
 docker compose up -d
 ```
 
@@ -29,8 +23,8 @@ Visit http://localhost:3000
 ### Option 2: Node.js
 
 ```bash
-git clone https://github.com/yourname/openreviews
-cd openreviews
+git clone https://github.com/seankd3/open-reviews.git
+cd open-reviews
 npm install
 npm run dev
 ```
@@ -120,14 +114,13 @@ Features:
 
 ## License
 
-MIT - Do whatever you want. Just don't lock people into monthly fees for their own data.
+[MIT](LICENSE) - Do whatever you want. Just don't lock people into monthly fees for their own data.
 
 ## 💝 Support
 
 This is free software. If it's useful to you, consider:
 
 - ⭐ **Star this repo** - helps others find it
-- 💰 **[Pay what you want](https://buy.stripe.com/test_xxx)** - if it saves you $299/mo, maybe throw $20 my way?
 - 🐛 **Report bugs** - open an issue
 - 🔧 **Contribute** - PRs welcome
 
